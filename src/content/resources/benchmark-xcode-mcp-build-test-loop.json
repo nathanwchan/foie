@@ -1,0 +1,37 @@
+{
+  "id": "benchmark-xcode-mcp-build-test-loop",
+  "slug": "benchmark-xcode-mcp-build-test-loop",
+  "canonicalUrl": "https://www.avanderlee.com/ai-development/xcode-mcp-vs-xcodebuild/",
+  "title": "Xcode MCP vs xcodebuild: build and test speed compared",
+  "publisher": "SwiftLee",
+  "publisherUrl": "https://www.avanderlee.com/",
+  "authors": [
+    {
+      "name": "Antoine van der Lee",
+      "url": "https://www.avanderlee.com/"
+    }
+  ],
+  "publishedAt": "2026-11-23",
+  "discoveredAt": "2026-11-29",
+  "lastVerifiedAt": "2026-11-29",
+  "format": "article",
+  "topics": [
+    "xcode-tooling",
+    "testing-evaluation",
+    "agent-workflows"
+  ],
+  "summary": "Antoine van der Lee measures shorter repeated builds and small test runs with Xcode MCP on a roughly 200-target workspace. His macOS benchmark found little difference on the full app test plan and occasional slowdowns when switching tools in one worktree, giving iOS teams specific conditions to measure on their own schemes.",
+  "takeaway": "Benchmark repeated edits and focused tests with each tool on the same Xcode version. Measure the first run after switching tools before deciding what to standardize in agent worktrees.",
+  "media": {
+    "type": "image",
+    "url": "https://swiftlee-banners.herokuapp.com/imagegenerator.php?title=Xcode+MCP+vs+xcodebuild%3A+build+and+test+speed+compared",
+    "alt": "SwiftLee article cover for the Xcode MCP and xcodebuild benchmark"
+  },
+  "availability": "available",
+  "userIds": [
+    "antoine-van-der-lee"
+  ],
+  "relatedResourceIds": [
+    "xcode-mcp-approval-and-headless-verification"
+  ]
+}

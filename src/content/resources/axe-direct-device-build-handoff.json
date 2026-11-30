@@ -1,0 +1,40 @@
+{
+  "id": "axe-direct-device-build-handoff",
+  "slug": "axe-direct-device-build-handoff",
+  "canonicalUrl": "https://x.com/camsoft2000/status/2125711901065961708",
+  "title": "Deliver an agent-built iOS app directly to a test iPhone",
+  "publisher": "X",
+  "publisherUrl": "https://x.com/",
+  "authors": [
+    {
+      "name": "Cameron Cooke",
+      "url": "https://x.com/camsoft2000"
+    }
+  ],
+  "publishedAt": "2026-11-25",
+  "discoveredAt": "2026-11-29",
+  "lastVerifiedAt": "2026-11-29",
+  "format": "social",
+  "topics": [
+    "xcode-tooling",
+    "sdlc-automation",
+    "human-in-the-loop"
+  ],
+  "summary": "Cameron Cooke demonstrates asking an agent to build an app on a remote Mac, then installing the signed build from AXe Mirror on a physical iPhone. The demo also shows selecting or creating a Simulator, and his follow-up suggests using the streamed Simulator for incremental review and the installed build for final device checks.",
+  "takeaway": "Review iterations on a streamed Simulator, then install the signed build on a test iPhone and run the device-only acceptance checks before sign-off.",
+  "media": {
+    "type": "x",
+    "postId": "2125711901065961708",
+    "videoUrl": "https://video.twimg.com/amplify_video/2125711817892601858/vid/avc1/1920x1080/7SZbGK4iH41kmb5L.mp4?tag=29",
+    "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2125711817892601858/img/9nGXTHduEsypDNh7.jpg",
+    "title": "Cameron Cooke demonstrates sending a signed AXe build to an iPhone and installing it"
+  },
+  "availability": "available",
+  "userIds": [
+    "cameron-cooke"
+  ],
+  "relatedResourceIds": [
+    "shared-simulator-identity-for-remote-agent-review",
+    "axe-snapshot-scoped-device-verification"
+  ]
+}

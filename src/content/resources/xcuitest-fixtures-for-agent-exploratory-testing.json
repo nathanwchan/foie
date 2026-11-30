@@ -1,0 +1,33 @@
+{
+  "id": "xcuitest-fixtures-for-agent-exploratory-testing",
+  "slug": "xcuitest-fixtures-for-agent-exploratory-testing",
+  "canonicalUrl": "https://dev.to/garjelin/an-agent-at-the-simulator-how-i-let-claude-code-drive-our-ios-app-through-xcuitest-e9o",
+  "title": "An agent at the simulator: how I let Claude Code drive our iOS app through XCUITest",
+  "publisher": "DEV Community",
+  "publisherUrl": "https://dev.to/",
+  "authors": [
+    {
+      "name": "Sergey Yakimov",
+      "url": "https://dev.to/garjelin"
+    }
+  ],
+  "publishedAt": "2026-11-29",
+  "discoveredAt": "2026-11-29",
+  "lastVerifiedAt": "2026-11-29",
+  "format": "article",
+  "topics": [
+    "testing-evaluation",
+    "agent-workflows",
+    "visual-validation"
+  ],
+  "summary": "Sergey Yakimov reuses XCUITest launch fixtures to give Claude Code a known Simulator state, then captures a text result and screenshot for each action. In his team’s coverage review the agent separated 46 genuine test gaps from 14 reporting errors across 80 grouped cases, and he describes how test retries silently switched the active test user.",
+  "takeaway": "Start exploratory runs from named test fixtures and retain the screenshots and action log. Return failed actions to the agent without restarting the session under a different test identity.",
+  "media": {
+    "type": "image",
+    "url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs5w4ck8l4z3rcwxy2rfp.png",
+    "alt": "Sergey Yakimov’s article cover showing an illustrative iPhone test screen and numbered interaction steps"
+  },
+  "availability": "available",
+  "userIds": [],
+  "relatedResourceIds": []
+}
