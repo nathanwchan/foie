@@ -1,0 +1,36 @@
+{
+  "id": "appcontrolbench-simulator-tools-and-xcuitest-fallback",
+  "slug": "appcontrolbench-simulator-tools-and-xcuitest-fallback",
+  "canonicalUrl": "https://argent.swmansion.com/blog/ai-agent-ios-app-control-benchmark/",
+  "title": "Do AI Agents Need a Tool to Control iOS Apps? We Measured",
+  "publisher": "Argent Blog",
+  "publisherUrl": "https://argent.swmansion.com/blog/",
+  "authors": [
+    {
+      "name": "Błażej Kustra",
+      "url": "https://argent.swmansion.com/blog/ai-agent-ios-app-control-benchmark/"
+    }
+  ],
+  "publishedAt": "2026-12-04",
+  "discoveredAt": "2026-12-06",
+  "lastVerifiedAt": "2026-12-06",
+  "format": "article",
+  "topics": [
+    "testing-evaluation",
+    "xcode-tooling",
+    "agent-workflows"
+  ],
+  "summary": "Błażej Kustra reports that Simulator control tools scored 82.5%–100% across model setups in Software Mansion’s 960-run benchmark. One model at high reasoning effort passed every task with only a shell by writing disposable XCUITests, averaging 246 seconds. The benchmark covers two apps and grades final screenshots.",
+  "takeaway": "On your own seeded Simulator tasks, compare completion, time, and cost with and without a control tool. Confirm that the tool’s cleanup leaves the screen your grader expects.",
+  "media": {
+    "type": "image",
+    "url": "https://argent.swmansion.com/_astro/appcontrolbench-completion-vs-time.BV-7TESG_ZG7qmE.webp",
+    "alt": "AppControlBench chart plotting task completion and mean time for 16 model and tool setups"
+  },
+  "availability": "available",
+  "userIds": [],
+  "relatedResourceIds": [
+    "simulator-tools-app-confirmed-benchmark",
+    "xcuitest-fixtures-for-agent-exploratory-testing"
+  ]
+}

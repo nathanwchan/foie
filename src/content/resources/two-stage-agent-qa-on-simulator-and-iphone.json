@@ -1,0 +1,35 @@
+{
+  "id": "two-stage-agent-qa-on-simulator-and-iphone",
+  "slug": "two-stage-agent-qa-on-simulator-and-iphone",
+  "canonicalUrl": "https://de.linkedin.com/posts/niklas-lurse_buildingpineflight-mobiletesting-kiagenten-activity-7534213647020265473-ulj8",
+  "title": "Two-stage agent QA on the Simulator and physical iPhone",
+  "publisher": "LinkedIn",
+  "publisherUrl": "https://www.linkedin.com/",
+  "authors": [
+    {
+      "name": "Niklas Lurse",
+      "url": "https://de.linkedin.com/in/niklas-lurse"
+    }
+  ],
+  "publishedAt": "2026-12-03",
+  "discoveredAt": "2026-12-06",
+  "lastVerifiedAt": "2026-12-06",
+  "format": "social",
+  "topics": [
+    "testing-evaluation",
+    "visual-validation",
+    "human-in-the-loop"
+  ],
+  "summary": "Niklas Lurse describes using Claude for quick, repeatable checks on simulated devices, then exercising behavior such as push notifications, app switching, and network changes on physical phones. His small device lab also keeps agent actions within an approved scope and requires human approval for actions outside it.",
+  "takeaway": "Run routine UI checks on the Simulator, then give the agent a short physical-iPhone checklist for push, app switching, and network transitions. Keep deployment outside the test scope.",
+  "media": {
+    "type": "image",
+    "url": "https://media.licdn.com/dms/image/v2/D4E22AQHxltRjlOHZ7Q/feedshare-image-high-res/B4EaI7nYzNHQAQ-/0/1796296511262?e=2147483647&v=beta&t=qcEGeDQCIiV3Rm6al0Gh2bPgbrt2V5ndAdY6Z8dGMIU",
+    "alt": "A physical iPhone and Android phone displaying the author’s test app"
+  },
+  "availability": "available",
+  "userIds": [],
+  "relatedResourceIds": [
+    "axe-direct-device-build-handoff"
+  ]
+}

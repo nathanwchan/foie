@@ -1,0 +1,37 @@
+{
+  "id": "parse-instruments-traces-before-agent-analysis",
+  "slug": "parse-instruments-traces-before-agent-analysis",
+  "canonicalUrl": "https://www.avanderlee.com/ai-development/xctrace-parse-xcode-instruments-traces-with-ai-agents/",
+  "title": "xctrace: Parse Xcode Instruments Traces with AI Agents",
+  "publisher": "SwiftLee",
+  "publisherUrl": "https://www.avanderlee.com/",
+  "authors": [
+    {
+      "name": "Antoine van der Lee",
+      "url": "https://www.avanderlee.com/"
+    }
+  ],
+  "publishedAt": "2026-11-30",
+  "discoveredAt": "2026-12-06",
+  "lastVerifiedAt": "2026-12-06",
+  "format": "article",
+  "topics": [
+    "agent-workflows",
+    "xcode-tooling",
+    "testing-evaluation"
+  ],
+  "summary": "Antoine van der Lee asked Claude to analyze the same Instruments recording three ways. All runs found the thumbnail-loading issue he had identified manually, but the other findings varied. Parsing the trace first and feeding compact evidence to the agent brought its analysis to 28 seconds in that single demo.",
+  "takeaway": "Keep a deterministic trace parser and give the agent ranked findings with supporting frames or time ranges. Re-record the same interaction to verify the fix against the original baseline.",
+  "media": {
+    "type": "image",
+    "url": "https://www.avanderlee.com/_sl/img/2026/12/agent-context-window-trace-loaded.webp",
+    "alt": "Illustrative comparison of agent context before and after adding an Instruments trace"
+  },
+  "availability": "available",
+  "userIds": [
+    "antoine-van-der-lee"
+  ],
+  "relatedResourceIds": [
+    "benchmark-xcode-mcp-build-test-loop"
+  ]
+}

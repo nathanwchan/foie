@@ -1,0 +1,35 @@
+{
+  "id": "replay-session-behavior-before-ios-migration",
+  "slug": "replay-session-behavior-before-ios-migration",
+  "canonicalUrl": "https://www.linkedin.com/pulse/rethinking-technical-debt-ai-era-amit-kumar-tqnwc",
+  "title": "Rethinking Technical Debt in the AI Era",
+  "publisher": "Modern iOS Engineering",
+  "publisherUrl": "https://www.linkedin.com/newsletters/modern-ios-engineering-7499269334318571520/",
+  "authors": [
+    {
+      "name": "Amit Kumar",
+      "url": "https://www.linkedin.com/in/amitnw"
+    }
+  ],
+  "publishedAt": "2026-12-07",
+  "discoveredAt": "2026-12-06",
+  "lastVerifiedAt": "2026-12-06",
+  "format": "article",
+  "topics": [
+    "agent-readable-architecture",
+    "testing-evaluation",
+    "human-in-the-loop"
+  ],
+  "summary": "Amit Kumar illustrates how an agent can run the same iOS behavior check before and after migrating a caller to a smaller session API. In his account-switching example, both versions can look right on screen while a late response writes the old account’s posts to the new account’s cache.",
+  "takeaway": "Before migrating the first session caller, give the agent two test accounts and a delayed response. Compare both the visible feed and the cache writes before expanding the migration.",
+  "media": {
+    "type": "image",
+    "url": "https://media.licdn.com/dms/image/v2/D5612AQGqbEcaXJdtaA/article-cover_image-shrink_720_1280/B56aJOYkvjHwAQ-/0/1796611401652?e=2147483647&v=beta&t=OAnNPAmz7dyFeWEcmQsmHmAy3g3bqHikdjsCJs1AjDg",
+    "alt": "Source illustration of an account switch and a late response reaching the wrong cache after a refactor"
+  },
+  "availability": "available",
+  "userIds": [],
+  "relatedResourceIds": [
+    "agent-guided-ios-build-boundary-refactor"
+  ]
+}

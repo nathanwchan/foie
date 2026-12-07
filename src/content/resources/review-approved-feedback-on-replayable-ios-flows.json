@@ -1,0 +1,37 @@
+{
+  "id": "review-approved-feedback-on-replayable-ios-flows",
+  "slug": "review-approved-feedback-on-replayable-ios-flows",
+  "canonicalUrl": "https://www.avanderlee.com/ai-development/share-ios-simulator-flows-with-designers-and-qa-engineers/",
+  "title": "Share iOS Simulator Flows with Designers and QA Engineers",
+  "publisher": "SwiftLee",
+  "publisherUrl": "https://www.avanderlee.com/",
+  "authors": [
+    {
+      "name": "Antoine van der Lee",
+      "url": "https://www.avanderlee.com/"
+    }
+  ],
+  "publishedAt": "2026-12-06",
+  "discoveredAt": "2026-12-06",
+  "lastVerifiedAt": "2026-12-06",
+  "format": "article",
+  "topics": [
+    "visual-validation",
+    "agent-workflows",
+    "human-in-the-loop"
+  ],
+  "summary": "Antoine van der Lee shows how an agent records an iOS Simulator path with screenshot checkpoints, then a human publishes a versioned review page. Designers comment on specific screens or elements, and only approved comments from the shared page reach the agent before it changes the code and replays the flow.",
+  "takeaway": "Record one onboarding path with fixture data. Review the screenshots before sharing, approve specific comments, and replay the same checkpoints before publishing the next version.",
+  "media": {
+    "type": "image",
+    "url": "https://www.avanderlee.com/_sl/img/2026/12/rocketsim-shared-flow-reviewer-comments.webp",
+    "alt": "A browser view of four linked Simulator screens with comments attached to specific elements"
+  },
+  "availability": "available",
+  "userIds": [
+    "antoine-van-der-lee"
+  ],
+  "relatedResourceIds": [
+    "shared-simulator-identity-for-remote-agent-review"
+  ]
+}
