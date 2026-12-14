@@ -1,0 +1,35 @@
+{
+  "id": "agent-reproduces-swiftui-fold-layout-loop",
+  "slug": "agent-reproduces-swiftui-fold-layout-loop",
+  "canonicalUrl": "https://fatbobman.com/en/posts/learning-and-building-with-ai-agents/",
+  "title": "A Few Reflections on Learning and Building with AI Agents Over the Past Few Months",
+  "publisher": "Fatbobman’s Blog",
+  "publisherUrl": "https://fatbobman.com/en/",
+  "authors": [
+    {
+      "name": "Fatbobman",
+      "url": "https://fatbobman.com/en/about/"
+    }
+  ],
+  "publishedAt": "2026-12-09",
+  "discoveredAt": "2026-12-13",
+  "lastVerifiedAt": "2026-12-13",
+  "format": "article",
+  "topics": [
+    "testing-evaluation",
+    "visual-validation",
+    "agent-workflows"
+  ],
+  "summary": "Fatbobman describes an agent running more than 400 fold cycles in the iPhone Duo Simulator to reproduce an intermittent black screen. The investigation traced it to floating-point noise in geometry measurements that repeatedly triggered SwiftUI layout in the author’s implementation.",
+  "takeaway": "When a fold transition goes black, give the agent the exact interaction sequence and ask it to log geometry changes across repeated cycles. Turn a reliable reproduction into a regression check.",
+  "media": {
+    "type": "image",
+    "url": "https://og.fatbobman.com/card/learning-and-building-with-ai-agents-en.webp",
+    "alt": "Fatbobman’s cover for the article on learning and building with coding agents"
+  },
+  "availability": "available",
+  "userIds": [],
+  "relatedResourceIds": [
+    "iphone-duo-agent-review-and-simulator-transitions"
+  ]
+}

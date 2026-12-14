@@ -1,0 +1,33 @@
+{
+  "id": "agent-shared-decisions-to-human-ios-release",
+  "slug": "agent-shared-decisions-to-human-ios-release",
+  "canonicalUrl": "https://publicador.9ideias.com/artigos/do-primeiro-commit-a-app-store-em-um-dia-a-esteira-com-ia-por-tras-dos-meus-apps-Swe2X3OZh7CAiTRr",
+  "title": "Do primeiro commit à App Store em um dia: a esteira com IA por trás dos meus apps",
+  "publisher": "Felipe Bevi · Projetos e engenharia",
+  "publisherUrl": "https://9ideias.com/",
+  "authors": [
+    {
+      "name": "Felipe Bevi",
+      "url": "https://br.linkedin.com/in/felipebevi"
+    }
+  ],
+  "publishedAt": "2026-12-09",
+  "discoveredAt": "2026-12-13",
+  "lastVerifiedAt": "2026-12-13",
+  "format": "article",
+  "topics": [
+    "sdlc-automation",
+    "agent-workflows",
+    "human-in-the-loop"
+  ],
+  "summary": "Felipe Bevi describes how Claude Code, Codex, and Grok used a shared project record across machines while he shipped seven iPhone apps. A macOS CI job generated the Xcode project, signed builds, and uploaded them to TestFlight. Bevi tested on an iPhone and submitted to App Review himself.",
+  "takeaway": "Give agents a shared record of decisions and open work. Let CI deliver signed TestFlight builds, then have a person validate the device build and submit it to Apple.",
+  "media": {
+    "type": "image",
+    "url": "https://publicador.9ideias.com/artigos/do-primeiro-commit-a-app-store-em-um-dia-a-esteira-com-ia-por-tras-dos-meus-apps-Swe2X3OZh7CAiTRr/capa.png",
+    "alt": "Source cover showing the seven iPhone apps built with the release workflow"
+  },
+  "availability": "available",
+  "userIds": [],
+  "relatedResourceIds": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "xcode-live-diagnostics-and-validation-plan",
+  "slug": "xcode-live-diagnostics-and-validation-plan",
+  "canonicalUrl": "https://developer.apple.com/videos/play/tech-talks/111472/",
+  "title": "Plans and Validations | Agentic coding practice (Episode 3)",
+  "publisher": "Apple Developer",
+  "publisherUrl": "https://developer.apple.com/videos/tech-talks/",
+  "authors": [
+    {
+      "name": "Nathan Lawrence",
+      "url": "https://developer.apple.com/videos/play/tech-talks/111472/"
+    }
+  ],
+  "publishedAt": "2026-12-11",
+  "discoveredAt": "2026-12-13",
+  "lastVerifiedAt": "2026-12-13",
+  "format": "video",
+  "topics": [
+    "xcode-tooling",
+    "testing-evaluation",
+    "agent-readable-architecture"
+  ],
+  "summary": "Nathan Lawrence shows how a coding agent can request live Xcode diagnostics, render a preview, and run selected tests while it works. He gives a Swift example where separate types for decrypted display data and encrypted network data let the compiler catch an invalid handoff.",
+  "takeaway": "Choose one invalid state transition in your Swift app and encode it at the type boundary. Give the agent a focused test and a preview that exercise the valid path.",
+  "media": {
+    "type": "video",
+    "url": "https://devstreaming-cdn.apple.com/videos/tech-talks/111472/1/74608bc8-9eae-40a1-922b-08a9ba6dc724/downloads/tech-talks-111472_hd.mp4",
+    "posterUrl": "https://devimages-cdn.apple.com/wwdc-services/images/8/11408/11408_wide_250x141_2x.jpg",
+    "title": "Apple Developer Tech Talk on planning and validating changes with a coding agent"
+  },
+  "availability": "available",
+  "userIds": [],
+  "relatedResourceIds": [
+    "agent-prototypes-with-realistic-swiftui-content",
+    "xcode-mcp-approval-and-headless-verification"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "agent-prototypes-with-realistic-swiftui-content",
+  "slug": "agent-prototypes-with-realistic-swiftui-content",
+  "canonicalUrl": "https://developer.apple.com/videos/play/tech-talks/111471/",
+  "title": "Prototype with intention | Agentic coding practice (Episode 2)",
+  "publisher": "Apple Developer",
+  "publisherUrl": "https://developer.apple.com/videos/tech-talks/",
+  "authors": [
+    {
+      "name": "Sam Iglesias",
+      "url": "https://developer.apple.com/videos/play/tech-talks/111471/"
+    }
+  ],
+  "publishedAt": "2026-12-09",
+  "discoveredAt": "2026-12-13",
+  "lastVerifiedAt": "2026-12-13",
+  "format": "video",
+  "topics": [
+    "visual-validation",
+    "agent-workflows",
+    "human-in-the-loop"
+  ],
+  "summary": "Sam Iglesias uses an agent to explore SwiftUI concepts for a book-club app. Real book covers and long titles exposed color and layout issues the placeholder screens hid. He also shows how a temporary tuning panel lets a designer try animation changes beside the prototype.",
+  "takeaway": "Give the agent realistic long titles and images for one SwiftUI screen. Put animation parameters in a temporary tuning panel, then review the chosen motion at the actual phone width.",
+  "media": {
+    "type": "video",
+    "url": "https://devstreaming-cdn.apple.com/videos/tech-talks/111471/1/544156c4-17cd-4411-b3cf-e880b7b7b50a/downloads/tech-talks-111471_hd.mp4",
+    "posterUrl": "https://devimages-cdn.apple.com/wwdc-services/images/8/11407/11407_wide_250x141_2x.jpg",
+    "title": "Apple Developer Tech Talk on using coding agents to prototype and refine SwiftUI"
+  },
+  "availability": "available",
+  "userIds": [],
+  "relatedResourceIds": [
+    "xcode-live-diagnostics-and-validation-plan"
+  ]
+}

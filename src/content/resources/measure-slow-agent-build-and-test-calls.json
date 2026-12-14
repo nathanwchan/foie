@@ -1,0 +1,35 @@
+{
+  "id": "measure-slow-agent-build-and-test-calls",
+  "slug": "measure-slow-agent-build-and-test-calls",
+  "canonicalUrl": "https://x.com/marcos_placona/status/2130926242090438995",
+  "title": "Measure agent waits before making Xcode builds asynchronous",
+  "publisher": "X",
+  "publisherUrl": "https://x.com/",
+  "authors": [
+    {
+      "name": "Marcos Placona",
+      "url": "https://x.com/marcos_placona"
+    }
+  ],
+  "publishedAt": "2026-12-10",
+  "discoveredAt": "2026-12-13",
+  "lastVerifiedAt": "2026-12-13",
+  "format": "social",
+  "topics": [
+    "agent-workflows",
+    "xcode-tooling",
+    "testing-evaluation"
+  ],
+  "summary": "Marcos Placona timed 6,287 shell calls from a week of Claude Code logs. The 4% that took at least a minute accounted for 10.6 of 15.9 hours of waiting, across work such as Xcode builds, tests, and video renders. He found 23 long calls where the agent had written a polling loop.",
+  "takeaway": "Record call-to-result times on your own iOS build and test tools. Use the slow tail to choose which commands should return a job ID and report completion later.",
+  "media": {
+    "type": "image",
+    "url": "https://pbs.twimg.com/media/HZKSH_vaUAAmfuY.jpg",
+    "alt": "Marcos Placona’s chart showing the duration and cumulative wait for 6,287 agent shell calls"
+  },
+  "availability": "available",
+  "userIds": [],
+  "relatedResourceIds": [
+    "bounded-signing-preflight-for-agent-ios-builds"
+  ]
+}

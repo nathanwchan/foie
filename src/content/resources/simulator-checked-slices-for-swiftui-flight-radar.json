@@ -1,0 +1,33 @@
+{
+  "id": "simulator-checked-slices-for-swiftui-flight-radar",
+  "slug": "simulator-checked-slices-for-swiftui-flight-radar",
+  "canonicalUrl": "https://alexmak.net/2026/12/08/planes-above-me-my-first-iphone-app/",
+  "title": "Planes Above Me: my first iPhone app",
+  "publisher": "alexmak.net",
+  "publisherUrl": "https://alexmak.net/",
+  "authors": [
+    {
+      "name": "alexmak",
+      "url": "https://alexmak.net/author/alexmak/"
+    }
+  ],
+  "publishedAt": "2026-12-08",
+  "discoveredAt": "2026-12-13",
+  "lastVerifiedAt": "2026-12-13",
+  "format": "article",
+  "topics": [
+    "agent-workflows",
+    "testing-evaluation",
+    "human-in-the-loop"
+  ],
+  "summary": "alexmak describes shipping a native flight radar by splitting the specification into small steps for Claude Code, then checking each step on the Simulator and an iPhone. The author used the Simulator for the half-open iPhone Duo layout and describes fixing issues found by beta testers during App Review.",
+  "takeaway": "Split one feature into increments you can exercise on the Simulator. Use a physical iPhone for the interactions you can test there, and record which form-factor checks still need hardware.",
+  "media": {
+    "type": "image",
+    "url": "https://alexmak.net/wp-content/uploads/2026/12/og-image.png",
+    "alt": "Source preview image for the Planes Above Me iPhone app"
+  },
+  "availability": "available",
+  "userIds": [],
+  "relatedResourceIds": []
+}
